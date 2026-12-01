@@ -288,17 +288,14 @@
     --bg:           #0b0d10;
     --bg-elev:      #111418;
     --bg-card:      #0f1216;
-    --border:       #1d2228;
+    --border:       #20262d;
     --border-soft:  #161a1f;
     --fg:           #e6e8ec;
     --fg-2:         #b6bcc6;
-    --fg-3:         #7d8590;
-    --fg-4:         #545c66;
-    --accent:       #b6f36a;   /* signature lime */
-    --accent-2:     #7ee3b8;
-    --cyan:         #79c0ff;
-    --magenta:      #d2a8ff;
-    --yellow:       #f0c674;
+    --fg-3:         #8b949e;   /* secondary text, 6.3:1 */
+    --fg-4:         #768089;   /* muted text, ≥4.5:1 on cards */
+    --accent:       #b6f36a;   /* signature lime — the one accent */
+    --cyan:         #79c0ff;   /* the one secondary */
     --link:         #cdeeff;
 
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -559,7 +556,7 @@
   .doc .star { color: var(--fg-4); }
   .doc .at   { color: var(--accent); }
   .doc .key  { color: var(--cyan); }
-  .doc .str  { color: var(--accent-2); }
+  .doc .str  { color: var(--accent); }
 
   /* ---------- Service cards ---------- */
   .cards {
@@ -826,7 +823,7 @@
   .yaml .grp { white-space: pre-wrap; break-inside: avoid; margin-bottom: 14px; }
   .yaml .c { color: var(--fg-4); }
   .yaml .k { color: var(--cyan); }
-  .yaml .s { color: var(--accent-2); }
+  .yaml .s { color: var(--accent); }
   .yaml .d { color: var(--fg-3); }
 
   /* ---------- Responsive ---------- */
