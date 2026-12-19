@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tech Inbox: weekly AI &amp; data engineering picks</title>
+<meta name="description" content="This week&#x27;s top 5 in AI, data engineering and data architecture: Lies, Damned Lies, and AI Benchmarks · Evidence from scaling agents at Anthropic · DuckDB Scales: one DuckDB query across many nodes · pdfctx: document retrieval for agents, no indexing model · context-mode: keep tool output out of…" />
+<meta name="author" content="Oleh Hrynyk" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://olehhrynyk.github.io/tech-inbox/" />
+<link rel="alternate" type="application/atom+xml" title="Tech Inbox" href="https://olehhrynyk.github.io/tech-inbox/feed.xml" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Oleh Hrynyk" />
+<meta property="og:url" content="https://olehhrynyk.github.io/tech-inbox/" />
+<meta property="og:title" content="Tech Inbox: weekly AI &amp; data engineering picks" />
+<meta property="og:description" content="This week&#x27;s top 5 in AI, data engineering and data architecture: Lies, Damned Lies, and AI Benchmarks · Evidence from scaling agents at Anthropic · DuckDB Scales: one DuckDB query across many nodes · pdfctx: document retrieval for agents, no indexing model · context-mode: keep tool output out of…" />
+<meta property="og:image" content="https://olehhrynyk.github.io/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tech Inbox: weekly AI &amp; data engineering picks" />
+<meta name="twitter:description" content="This week&#x27;s top 5 in AI, data engineering and data architecture: Lies, Damned Lies, and AI Benchmarks · Evidence from scaling agents at Anthropic · DuckDB Scales: one DuckDB query across many nodes · pdfctx: document retrieval for agents, no indexing model · context-mode: keep tool output out of…" />
+<meta name="twitter:image" content="https://olehhrynyk.github.io/og-image.png" />
+<meta name="theme-color" content="#0b0d10" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://olehhrynyk.github.io/#website",
+   "url": "https://olehhrynyk.github.io/",
+   "name": "Oleh Hrynyk"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://olehhrynyk.github.io/#person",
+   "name": "Oleh Hrynyk",
+   "url": "https://olehhrynyk.github.io/"
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://olehhrynyk.github.io/tech-inbox/#page",
+   "url": "https://olehhrynyk.github.io/tech-inbox/",
+   "name": "Tech Inbox: weekly AI & data engineering picks",
+   "description": "This week's top 5 in AI, data engineering and data architecture: Lies, Damned Lies, and AI Benchmarks · Evidence from scaling agents at Anthropic · DuckDB Scales: one DuckDB query across many nodes · pdfctx: document retrieval for agents, no indexing model · context-mode: keep tool output out of…",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://olehhrynyk.github.io/#website"
+   },
+   "author": {
+    "@id": "https://olehhrynyk.github.io/#person"
+   },
+   "datePublished": "2026-12-19",
+   "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 5,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "name": "Lies, Damned Lies, and AI Benchmarks"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "name": "Evidence from scaling agents at Anthropic"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
+      "name": "DuckDB Scales: one DuckDB query across many nodes"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "name": "pdfctx: document retrieval for agents, no indexing model"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "url": "https://github.com/mksglu/context-mode",
+      "name": "context-mode: keep tool output out of your coding agent's context"
+     }
+    ]
+   }
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#0b0d10; --bg-elev:#111418; --bg-card:#0f1216; --border:#20262d; --border-soft:#161a1f;
+    --fg:#e6e8ec; --fg-2:#b6bcc6; --fg-3:#8b949e; --fg-4:#768089;
+    --accent:#b6f36a; --cyan:#79c0ff; --link:#cdeeff;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --radius:14px;
+  }
+  * { box-sizing:border-box; }
+  html { background:var(--bg); }
+  body {
+    margin:0; color:var(--fg); font-family:var(--sans); font-size:16px; line-height:1.55;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(182,243,106,0.05), transparent 60%),
+      radial-gradient(700px 400px at 0% 100%, rgba(121,192,255,0.04), transparent 60%),
+      var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { color:#fff; }
+  ::selection { background:rgba(182,243,106,0.25); color:#fff; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  .mono { font-family:var(--mono); }
+
+  .nav { position:sticky; top:0; z-index:30; background:rgba(11,13,16,0.78);
+    backdrop-filter:saturate(140%) blur(10px); -webkit-backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--border-soft); }
+  .nav-row { display:flex; align-items:center; gap:18px; padding:14px 24px; font-family:var(--mono); font-size:13px; max-width:880px; margin:0 auto; }
+  .brand { color:var(--fg); font-weight:500; white-space:nowrap; }
+  .brand .tilde { color:var(--accent); }
+  .brand .slash { color:var(--fg-4); }
+  .brand .here { color:var(--fg-2); }
+  .nav-links { display:flex; gap:4px; margin-left:auto; flex-wrap:wrap; }
+  .nav-links a { color:var(--fg-2); padding:6px 10px; border-radius:8px; border:1px solid transparent; white-space:nowrap; }
+  .nav-links a:hover { color:#fff; background:var(--bg-elev); border-color:var(--border); }
+  .nav-links .dollar { color:var(--accent); margin-right:4px; }
+  .nav-links a.cta { color:#0b0d10; background:var(--accent); border-color:var(--accent); font-weight:600; }
+  .nav-links a.cta:hover { background:#c5fa78; }
+
+  header.top { padding:56px 0 8px; }
+  .label { font-family:var(--mono); font-size:12px; color:var(--fg-3); margin-bottom:14px; display:inline-flex; align-items:center; gap:8px; }
+  .label::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px rgba(182,243,106,0.12); }
+  h1, h2, h3 { margin:0; letter-spacing:-0.02em; }
+  h1 { font-size:clamp(36px, 6vw, 60px); line-height:1.05; font-weight:700; }
+  .gt { color:var(--fg-3); font-weight:400; margin-right:10px; }
+  .gt::before { content:attr(data-p); }
+  p { color:var(--fg-2); margin:0 0 14px; }
+  .lead { font-size:18px; max-width:62ch; margin-top:18px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:22px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border:1px solid var(--border);
+    border-radius:999px; background:var(--bg-elev); font-family:var(--mono); font-size:12px; color:var(--fg-2); }
+  .chip .k { color:var(--fg-4); }
+
+  .file { border:1px solid var(--border); border-radius:var(--radius); background:var(--bg-card); overflow:hidden; }
+  .file-head { display:flex; align-items:center; gap:10px; padding:10px 14px; border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg, #14181d 0%, #0f1216 100%); font-family:var(--mono); font-size:12px; color:var(--fg-3); }
+  .lights { display:inline-flex; gap:6px; margin-right:4px; }
+  .light { width:10px; height:10px; border-radius:50%; }
+  .light.r { background:#ff5f57; } .light.y { background:#febc2e; } .light.g { background:#28c840; }
+  .file-head .name { color:var(--fg-2); }
+  .file-head .name .ext { color:var(--accent); }
+  .file-head .badge { margin-left:auto; color:var(--fg-4); font-size:11px; }
+  .file-body { padding:22px; }
+
+  section { padding:28px 0; }
+  .take p { font-size:17px; color:var(--fg); margin:0; max-width:68ch; }
+  .take .sig { font-family:var(--mono); font-size:12px; color:var(--fg-4); margin-top:12px; }
+
+  .picks { display:flex; flex-direction:column; gap:16px; }
+  .pick { display:grid; grid-template-columns:56px 1fr; gap:4px 18px; padding:24px; border:1px solid var(--border);
+    border-radius:var(--radius); background:var(--bg-card); }
+  .pick .rank { font-family:var(--mono); font-size:28px; font-weight:600; color:var(--accent); line-height:1; padding-top:4px; }
+  .pick .tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .tag { font-family:var(--mono); font-size:11px; color:var(--fg-3); padding:2px 8px; border:1px solid var(--border);
+    border-radius:999px; background:var(--bg-elev); }
+  .tag.cat { color:var(--cyan); border-color:rgba(121,192,255,0.35); }
+  .tag.v { color:#0b0d10; background:var(--accent); border-color:var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
+  .pick h2 { font-size:clamp(20px, 2.6vw, 24px); line-height:1.25; font-weight:700; }
+  .pick h2 a { color:#fff; }
+  .pick h2 a:hover { color:var(--accent); }
+  .pick h2 .ext { color:var(--fg-4); font-weight:400; font-size:.8em; margin-left:6px; }
+  .pick .src { font-family:var(--mono); font-size:12px; color:var(--fg-3); margin:6px 0 14px; display:flex; flex-wrap:wrap; gap:4px 12px; }
+  .pick .src .s + .s::before { content:"·"; color:var(--fg-4); margin-right:12px; }
+  .pick dl { margin:0; display:grid; grid-template-columns:110px 1fr; gap:10px 16px; }
+  .pick dt { font-family:var(--mono); font-size:12px; color:var(--cyan); padding-top:3px; }
+  .pick dt::after { content:":"; color:var(--fg-4); }
+  .pick dd { margin:0; color:var(--fg-2); font-size:15px; }
+  .pick .also { grid-column:2; font-family:var(--mono); font-size:12px; margin-top:14px; display:flex; flex-wrap:wrap; gap:6px 14px; }
+  .pick .also a { color:var(--fg-3); }
+  .pick .also a:hover { color:var(--fg); }
+  .pick .body { min-width:0; }
+
+  .legend { font-family:var(--mono); font-size:12px; color:var(--fg-3); display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:16px; }
+  .legend b { color:var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
+
+  h3.sec { font-family:var(--mono); font-size:13px; font-weight:500; color:var(--fg-2); margin-bottom:14px; letter-spacing:0; }
+  h3.sec .dollar { color:var(--accent); margin-right:6px; }
+  .steps { margin:0; padding:0; list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:10px; }
+  .steps li { counter-increment:s; display:grid; grid-template-columns:28px 1fr; gap:10px; color:var(--fg-2); font-size:15px; }
+  .steps li::before { content:counter(s, decimal-leading-zero); font-family:var(--mono); font-size:12px; color:var(--accent); padding-top:3px; }
+  .steps b { color:var(--fg); font-weight:600; }
+  .note { font-family:var(--mono); font-size:12px; color:var(--fg-4); margin:16px 0 0; }
+
+  .archive { list-style:none; margin:0; padding:0; }
+  .archive li { display:grid; grid-template-columns:150px 1fr; gap:16px; padding:12px 0; border-bottom:1px dashed var(--border); }
+  .archive li:last-child { border-bottom:0; }
+  .archive .d { font-family:var(--mono); font-size:13px; color:var(--accent); }
+  .archive .d span { color:var(--fg-4); margin-right:8px; }
+  .archive .t { color:var(--fg-2); font-size:14px; }
+  .archive a:hover .t { color:#fff; }
+  .archive .current .d::after { content:" ← you are here"; color:var(--fg-4); }
+
+  .empty { text-align:center; padding:48px 22px; color:var(--fg-3); font-family:var(--mono); font-size:14px; }
+
+  footer { padding:32px 0 48px; border-top:1px solid var(--border-soft); margin-top:28px; font-family:var(--mono); font-size:12px; color:var(--fg-4); }
+  footer .row { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  footer a { color:var(--fg-3); }
+  footer a:hover { color:var(--fg); }
+
+  @media (max-width:640px) {
+    .nav-links a:not(.cta) { display:none; }
+    header.top { padding-top:36px; }
+    .pick { grid-template-columns:1fr; padding:20px; }
+    .pick .rank { font-size:22px; }
+    .pick dl { grid-template-columns:1fr; gap:2px; }
+    .pick dd { margin-bottom:10px; }
+    .pick .also { grid-column:1; }
+    .archive li { grid-template-columns:1fr; gap:2px; }
+    .file-body { padding:18px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-row">
+    <a href="/" class="brand"><span class="tilde">~</span><span class="slash">/</span>oleh-hrynyk<span class="slash">/</span><span class="here">tech-inbox</span></a>
+    <div class="nav-links">
+      <a href="/"><span class="dollar">$</span>cd ~</a>
+      <a href="/tech-inbox/#archive"><span class="dollar">$</span>ls archive</a>
+      <a href="#method"><span class="dollar">$</span>man inbox</a>
+      <a href="/tech-inbox/feed.xml" class="cta">$ subscribe --rss</a>
+    </div>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="top">
+  <div class="label">weekly · issue #1 · 19 Dec 2026</div>
+  <h1><span class="gt" data-p="&gt;" aria-hidden="true"></span>Tech Inbox</h1>
+  <p class="lead">Five things worth your time in AI, data engineering and data architecture. Picked each week from GitHub, curated feeds and the web, then ranked head to head by an AI judging panel.</p>
+  <div class="chips">
+    <span class="chip"><span class="k">window</span> 12 Dec – 19 Dec 2026</span>
+    <span class="chip"><span class="k">screened</span> 347 posts · 123 repos · 68 feeds</span>
+    <span class="chip"><span class="k">arena</span> 10 finalists · 90 matchups</span>
+    <span class="chip"><span class="k">panel</span> Claude Opus 5.5 + Gemini 4 Neon argue · GPT-6.3 Astra judges</span>
+  </div>
+</header>
+
+<section class="take" aria-label="This week's take">
+  <div class="file">
+    <div class="file-head"><span class="lights"><span class="light r"></span><span class="light y"></span><span class="light g"></span></span><span class="name">take<span class="ext">.md</span></span><span class="badge">short take</span></div>
+    <div class="file-body"><p>This week&#x27;s thread is measurement over marketing. The strongest piece shows public benchmarks falling apart on inspection, and the most useful tools make agents cheaper to run and easier to audit: tool output kept out of context, documents searched with page-level citations. Anthropic adds rare production numbers on agent teams. On the data side, DuckDB stretching across a cluster could reshape lakehouse analytics once it leaves its Athena-only preview.</p></div>
+  </div>
+</section>
+
+<section aria-label="Top picks">
+  <div class="picks">
+  <article class="pick" id="pick-1">
+    <div class="rank" aria-hidden="true">01</div>
+    <div class="body">
+      <div class="tags"><span class="tag cat">AI engineering</span><span class="tag">article</span><span class="tag v" title="the ideas are the value">read</span></div>
+      <h2><a href="https://hamel.dev/blog/posts/benchmarks/" target="_blank" rel="noopener">Lies, Damned Lies, and AI Benchmarks<span class="ext" aria-hidden="true">↗</span></a></h2>
+      <div class="src"><span class="s">hamel.dev · Hamel Husain &amp; Antaripa Saha</span><span class="s">DeepSWE · OSWorld · RTEB · GDPx</span><span class="s">trace-level evidence</span></div>
+      <dl><dt>what</dt><dd>A trace-by-trace audit of popular public AI benchmarks. It shows graders failing valid answers over a missing keyword, impossible tasks scored by exit code, agents downloading the answer key from GitHub, and answer keys that are simply wrong.</dd><dt>why it matters</dt><dd>Leaderboard composites drive model choice and AI spend. The post cites a Terminal-Bench run that rose from 63% to 89% once unstated requirements were spelled out, and LiveMCPBench scores swinging from 58% to 77% across reruns of the same agent and judge.</dd><dt>use it when</dt><dd>Before choosing or switching models on benchmark scores. Read a sample of traces from any benchmark you rely on, then build evals on your own tasks.</dd><dt>watch out</dt><dd>It audits a selection of benchmarks. The examples show the failure modes, not how common each one is.</dd></dl>
+      
+    </div>
+  </article>
+  <article class="pick" id="pick-2">
+    <div class="rank" aria-hidden="true">02</div>
+    <div class="body">
+      <div class="tags"><span class="tag cat">AI engineering</span><span class="tag">article</span><span class="tag v" title="the ideas are the value">read</span></div>
+      <h2><a href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">Evidence from scaling agents at Anthropic<span class="ext" aria-hidden="true">↗</span></a></h2>
+      <div class="src"><span class="s">anthropic.com · Anthropic Institute</span><span class="s">~43k agents vs ~5.3k staff</span><span class="s">¾ of agents in teams of 10+</span></div>
+      <dl><dt>what</dt><dd>A report on how Anthropic runs Claude agent teams internally. By October 2026 its most-used agent platform ran about 43,000 agents at once against roughly 5,300 employees, and three-quarters of agents worked in teams of ten or more.</dd><dt>why it matters</dt><dd>Rare hard numbers on multi-agent work in production. It introduces a team scaling factor: bigger teams reach a given quality many times faster for only a little more compute, while smaller teams catch up given time. Week-plus tasks grew from 4% to about 70% of agent output.</dd><dt>use it when</dt><dd>You are planning multi-agent systems and need a reference for how team size trades time against compute, or for what agent-heavy engineering looks like.</dd><dt>watch out</dt><dd>Self-reported by a model vendor about its own tooling, in a setting far from a typical enterprise.</dd></dl>
+      
+    </div>
+  </article>
+  <article class="pick" id="pick-3">
+    <div class="rank" aria-hidden="true">03</div>
+    <div class="body">
+      <div class="tags"><span class="tag cat">Data engineering</span><span class="tag">release</span><span class="tag v" title="promising, not ready yet">watch</span></div>
+      <h2><a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/" target="_blank" rel="noopener">DuckDB Scales: one DuckDB query across many nodes<span class="ext" aria-hidden="true">↗</span></a></h2>
+      <div class="src"><span class="s">InfoQ · DuckLabs</span><span class="s">100 TB aggregation: 11.1 s, 256 workers</span><span class="s">preview in Amazon Athena</span><span class="s">open source planned H1 2027</span></div>
+      <dl><dt>what</dt><dd>An extension that splits one DuckDB query across many workers reading Iceberg or DuckLake tables on object storage. Workers swap intermediate results as files instead of talking to each other, so failed tasks simply retry, and small queries race a single-node run so they often never touch the cluster.</dd><dt>why it matters</dt><dd>DuckDB&#x27;s SQL dialect and ergonomics have been capped at one machine. DuckLabs reports a 100 TB, 866-billion-row dataset averaging 57 s per query on 256 workers, against 1.19 hours single-node a year earlier. That puts DuckDB in the conversation for lakehouse-scale analytics.</dd><dt>use it when</dt><dd>You already use DuckDB for local or single-node analytics and keep hitting the size ceiling, or you query Iceberg tables through Athena.</dd><dt>watch out</dt><dd>Preview in Amazon Athena only; the open-source release is planned for the first half of 2027. All figures are DuckLabs&#x27; own.</dd></dl>
+      
+    </div>
+  </article>
+  <article class="pick" id="pick-4">
+    <div class="rank" aria-hidden="true">04</div>
+    <div class="body">
+      <div class="tags"><span class="tag cat">Document AI</span><span class="tag">repo</span><span class="tag v" title="evaluate against your context">assess</span></div>
+      <h2><a href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">pdfctx: document retrieval for agents, no indexing model<span class="ext" aria-hidden="true">↗</span></a></h2>
+      <div class="src"><span class="s">github.com/StanislavV01/pdfctx</span><span class="s">FinanceBench: 97% agent accuracy</span><span class="s">~12k tokens per question</span><span class="s">MIT</span><span class="s">Python</span></div>
+      <dl><dt>what</dt><dd>Turns PDF, Word, PowerPoint, HTML and Markdown into a section tree of paragraphs and tables, with the page and bounding box on every block. Agents get MCP tools to navigate, search, cite and pack context, and every read is logged.</dd><dt>why it matters</dt><dd>It challenges the assumption that document RAG needs a model at indexing time. Agents using it answer 97% of held-out FinanceBench questions, matching PageIndex, in about two tool calls; search alone puts the evidence page in the top ten 84% of the time in about 50 ms.</dd><dt>use it when</dt><dd>You build agents over long financial, legal or technical documents and need page-level citations with cheap, model-free indexing.</dd><dt>watch out</dt><dd>Young, small project (about 800 stars, a handful of forks), and the benchmark is the author&#x27;s own.</dd></dl>
+      
+    </div>
+  </article>
+  <article class="pick" id="pick-5">
+    <div class="rank" aria-hidden="true">05</div>
+    <div class="body">
+      <div class="tags"><span class="tag cat">AI SDLC</span><span class="tag">repo</span><span class="tag v" title="worth a spike now">try</span></div>
+      <h2><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">context-mode: keep tool output out of your coding agent&#x27;s context<span class="ext" aria-hidden="true">↗</span></a></h2>
+      <div class="src"><span class="s">github.com/mksglu/context-mode</span><span class="s">42.7k★ (+6.3k this week)</span><span class="s">1.2M npm downloads</span><span class="s">JavaScript</span><span class="s">source-available</span></div>
+      <dl><dt>what</dt><dd>A local plugin for 11 coding agents. It runs file reads, commands and web fetches in a sandbox, stores the full output in a per-project SQLite full-text index, and hands the agent only the part it asks for.</dd><dt>why it matters</dt><dd>Tool output is what fills an agent&#x27;s context window and drives cost and drift in long sessions. On its benchmark rows with 10 KB or more of raw output, the median reply is 99.4% smaller. It is one of the fastest-growing repos this week.</dd><dt>use it when</dt><dd>Long coding-agent sessions run out of context, slow down or lose track of earlier work, especially in large repos or log-heavy tasks.</dd><dt>watch out</dt><dd>Source-available licence, not OSI open source. A paid hosted Gateway sits alongside the free plugin.</dd></dl>
+      
+    </div>
+  </article>
+  </div>
+  <div class="legend"><span><b>try</b> worth a spike now</span><span><b>assess</b> evaluate against your context</span><span><b>watch</b> promising, not ready yet</span><span><b>read</b> the ideas are the value</span></div>
+</section>
+
+<section id="method">
+  <div class="file">
+    <div class="file-head"><span class="lights"><span class="light r"></span><span class="light y"></span><span class="light g"></span></span><span class="name">method<span class="ext">.md</span></span><span class="badge">how each issue is made</span></div>
+    <div class="file-body">
+      <ol class="steps">
+        <li><span><b>Collect.</b> The week's most-starred new repos and GitHub's weekly trending list, about 70 engineering, research and vendor feeds, and targeted web searches for sources without a feed.</span></li>
+        <li><span><b>Filter.</b> Drop anything already featured, off-topic, unlicensed, or a list of links rather than a thing.</span></li>
+        <li><span><b>Shortlist.</b> Read the candidates and score them for novelty, practical use, evidence and momentum. The best ten become finalists.</span></li>
+        <li><span><b>Argue.</b> Two advocates, models from different AI labs, each write the strongest case for and against every finalist.</span></li>
+        <li><span><b>Judge.</b> A model from a third lab compares every pair of finalists without knowing which advocate wrote what. Each pair is judged twice, in separate runs with the order swapped, and a Bradley-Terry model turns the verdicts into one ranking.</span></li>
+        <li><span><b>Mix.</b> The top five, with at least one repo, at least one article, and no more than two from any one category.</span></li>
+        <li><span><b>Review.</b> Summaries are drafted by AI and checked by a human before the issue is published.</span></li>
+      </ol>
+      <p class="note"># links go to the original sources · nothing here is sponsored · vendor posts are judged on substance, not announcements</p>
+    </div>
+  </div>
+</section>
+
+<section id="archive">
+  <h3 class="sec"><span class="dollar">$</span>ls -r archive/</h3>
+  <ul class="archive"><li class="current"><a class="d" href="/tech-inbox/2026-12-19.html"><span>#1</span>2026-12-19</a><a href="/tech-inbox/2026-12-19.html"><span class="t">Lies, Damned Lies, and AI Benchmarks · Evidence from scaling agents at Anthropic · DuckDB Scales: one DuckDB query across many nodes · pdfctx: document retrieval for agents, no indexing model · context-mode: keep tool output out of your coding agent&#x27;s context</span></a></li></ul>
+</section>
+</main>
+<footer>
+  <div class="wrap row">
+    <span>Tech Inbox · curated weekly with AI-assisted research · <a href="/tech-inbox/feed.xml">rss</a></span>
+    <span><a href="/">© 2026 Oleh Hrynyk</a></span>
+  </div>
+</footer>
+</body>
+</html>

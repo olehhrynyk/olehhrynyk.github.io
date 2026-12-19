@@ -475,6 +475,20 @@
         window.open('https://docs.google.com/document/d/1nlnDSUZu5z8SKlN_kz5za6weRl7jEG65/edit?usp=share_link&ouid=117466674260343764299&rtpof=true&sd=true', '_blank', 'noopener');
       },
     },
+    inbox: {
+      desc: 'NEW — Tech Inbox: weekly top 5 in AI & data',
+      run: () => {
+        printHTML(`<div class="line">opening <span class="b">tech-inbox/</span>… <span class="ok">ok</span></div>`);
+        window.location.href = '/tech-inbox/';
+      },
+    },
+    shelf: {
+      desc: 'NEW — Skill Shelf: vetted agent skills for AI & data',
+      run: () => {
+        printHTML(`<div class="line">opening <span class="b">skill-shelf/</span>… <span class="ok">ok</span></div>`);
+        window.location.href = '/skill-shelf/';
+      },
+    },
     agenda: {
       desc: 'training agenda (PDF)',
       run: () => {

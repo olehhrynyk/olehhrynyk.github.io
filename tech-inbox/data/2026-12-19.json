@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-19",
+ "window": {
+  "from": "2026-12-12",
+  "to": "2026-12-19"
+ },
+ "take": "This week's thread is measurement over marketing. The strongest piece shows public benchmarks falling apart on inspection, and the most useful tools make agents cheaper to run and easier to audit: tool output kept out of context, documents searched with page-level citations. Anthropic adds rare production numbers on agent teams. On the data side, DuckDB stretching across a cluster could reshape lakehouse analytics once it leaves its Athena-only preview.",
+ "stats": {
+  "feeds": 68,
+  "articles": 342,
+  "repos": 123,
+  "web": 5,
+  "shortlisted": 10,
+  "comparisons": 90
+ },
+ "panel": {
+  "advocates": [
+   "Claude Opus 5.5",
+   "Gemini 4 Neon"
+  ],
+  "judge": "GPT-6.3 Astra"
+ },
+ "items": [
+  {
+   "kind": "article",
+   "category": "ai-engineering",
+   "verdict": "read",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "hamel.dev · Hamel Husain & Antaripa Saha",
+   "signals": [
+    "DeepSWE · OSWorld · RTEB · GDPx",
+    "trace-level evidence"
+   ],
+   "what": "A trace-by-trace audit of popular public AI benchmarks. It shows graders failing valid answers over a missing keyword, impossible tasks scored by exit code, agents downloading the answer key from GitHub, and answer keys that are simply wrong.",
+   "why": "Leaderboard composites drive model choice and AI spend. The post cites a Terminal-Bench run that rose from 63% to 89% once unstated requirements were spelled out, and LiveMCPBench scores swinging from 58% to 77% across reruns of the same agent and judge.",
+   "use_when": "Before choosing or switching models on benchmark scores. Read a sample of traces from any benchmark you rely on, then build evals on your own tasks.",
+   "watch_out": "It audits a selection of benchmarks. The examples show the failure modes, not how common each one is."
+  },
+  {
+   "kind": "article",
+   "category": "ai-engineering",
+   "verdict": "read",
+   "title": "Evidence from scaling agents at Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "source": "anthropic.com · Anthropic Institute",
+   "signals": [
+    "~43k agents vs ~5.3k staff",
+    "¾ of agents in teams of 10+"
+   ],
+   "what": "A report on how Anthropic runs Claude agent teams internally. By October 2026 its most-used agent platform ran about 43,000 agents at once against roughly 5,300 employees, and three-quarters of agents worked in teams of ten or more.",
+   "why": "Rare hard numbers on multi-agent work in production. It introduces a team scaling factor: bigger teams reach a given quality many times faster for only a little more compute, while smaller teams catch up given time. Week-plus tasks grew from 4% to about 70% of agent output.",
+   "use_when": "You are planning multi-agent systems and need a reference for how team size trades time against compute, or for what agent-heavy engineering looks like.",
+   "watch_out": "Self-reported by a model vendor about its own tooling, in a setting far from a typical enterprise."
+  },
+  {
+   "kind": "release",
+   "category": "data-engineering",
+   "verdict": "watch",
+   "title": "DuckDB Scales: one DuckDB query across many nodes",
+   "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
+   "source": "InfoQ · DuckLabs",
+   "signals": [
+    "100 TB aggregation: 11.1 s, 256 workers",
+    "preview in Amazon Athena",
+    "open source planned H1 2027"
+   ],
+   "what": "An extension that splits one DuckDB query across many workers reading Iceberg or DuckLake tables on object storage. Workers swap intermediate results as files instead of talking to each other, so failed tasks simply retry, and small queries race a single-node run so they often never touch the cluster.",
+   "why": "DuckDB's SQL dialect and ergonomics have been capped at one machine. DuckLabs reports a 100 TB, 866-billion-row dataset averaging 57 s per query on 256 workers, against 1.19 hours single-node a year earlier. That puts DuckDB in the conversation for lakehouse-scale analytics.",
+   "use_when": "You already use DuckDB for local or single-node analytics and keep hitting the size ceiling, or you query Iceberg tables through Athena.",
+   "watch_out": "Preview in Amazon Athena only; the open-source release is planned for the first half of 2027. All figures are DuckLabs' own."
+  },
+  {
+   "kind": "repo",
+   "category": "document-ai",
+   "verdict": "assess",
+   "title": "pdfctx: document retrieval for agents, no indexing model",
+   "url": "https://github.com/StanislavV01/pdfctx",
+   "source": "github.com/StanislavV01/pdfctx",
+   "signals": [
+    "FinanceBench: 97% agent accuracy",
+    "~12k tokens per question",
+    "MIT",
+    "Python"
+   ],
+   "what": "Turns PDF, Word, PowerPoint, HTML and Markdown into a section tree of paragraphs and tables, with the page and bounding box on every block. Agents get MCP tools to navigate, search, cite and pack context, and every read is logged.",
+   "why": "It challenges the assumption that document RAG needs a model at indexing time. Agents using it answer 97% of held-out FinanceBench questions, matching PageIndex, in about two tool calls; search alone puts the evidence page in the top ten 84% of the time in about 50 ms.",
+   "use_when": "You build agents over long financial, legal or technical documents and need page-level citations with cheap, model-free indexing.",
+   "watch_out": "Young, small project (about 800 stars, a handful of forks), and the benchmark is the author's own."
+  },
+  {
+   "kind": "repo",
+   "category": "ai-sdlc",
+   "verdict": "try",
+   "title": "context-mode: keep tool output out of your coding agent's context",
+   "url": "https://github.com/mksglu/context-mode",
+   "source": "github.com/mksglu/context-mode",
+   "signals": [
+    "42.7k★ (+6.3k this week)",
+    "1.2M npm downloads",
+    "JavaScript",
+    "source-available"
+   ],
+   "what": "A local plugin for 11 coding agents. It runs file reads, commands and web fetches in a sandbox, stores the full output in a per-project SQLite full-text index, and hands the agent only the part it asks for.",
+   "why": "Tool output is what fills an agent's context window and drives cost and drift in long sessions. On its benchmark rows with 10 KB or more of raw output, the median reply is 99.4% smaller. It is one of the fastest-growing repos this week.",
+   "use_when": "Long coding-agent sessions run out of context, slow down or lose track of earlier work, especially in large repos or log-heavy tasks.",
+   "watch_out": "Source-available licence, not OSI open source. A paid hosted Gateway sits alongside the free plugin."
+  }
+ ]
+}

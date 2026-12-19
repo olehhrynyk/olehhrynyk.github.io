@@ -1,0 +1,95 @@
+# Skill Shelf configuration.
+
+[shelf]
+per_category = 4             # seats per category; no minimum, empty beats filler
+challengers_per_week = 2     # new entrants per category each week (more while seats are empty)
+reread_days = 84             # full re-read of every listed skill at least this often
+removed_days = 56            # removed skills stay visible this long
+
+# Category ids are used everywhere. Keywords route a candidate to a category and filter scope
+# (whole words, case-insensitive; a trailing * makes a prefix).
+[categories.ai-engineering]
+label = "AI engineering"
+keywords = ["rag", "retrieval", "agent", "agents", "agentic", "mcp", "eval", "evals", "evaluation", "llm", "llms",
+            "embedding*", "prompt*", "langgraph", "langchain", "llamaindex", "fine-tun*", "guardrail*", "tool use"]
+
+[categories.ai-sdlc]
+label = "AI SDLC"
+keywords = ["spec", "specs", "specification", "spec-driven", "code review", "review", "qa", "testing", "test plan",
+            "tdd", "refactor*", "requirements", "prd", "adr", "architecture decision", "planning", "debugging"]
+
+[categories.data-engineering]
+label = "Data engineering"
+keywords = ["dbt", "sql", "spark", "pyspark", "airflow", "dagster", "prefect", "duckdb", "iceberg", "delta lake",
+            "kafka", "flink", "pipeline*", "etl", "elt", "warehouse", "lakehouse", "snowflake", "databricks",
+            "bigquery", "redshift", "postgres", "data quality"]
+
+[categories.data-architecture]
+label = "Data architecture"
+keywords = ["data model*", "schema", "ontolog*", "semantic", "semantic layer", "governance", "lineage", "catalog",
+            "data contract*", "knowledge graph", "metadata", "data mesh", "master data", "taxonomy", "rdf", "owl"]
+
+[categories.document-ai]
+label = "Document AI"
+keywords = ["pdf", "ocr", "document*", "docx", "xlsx", "pptx", "extraction", "invoice*", "transcri*", "speech",
+            "audio", "parsing", "forms"]
+
+[categories.aiops]
+label = "AIOps"
+keywords = ["incident*", "observability", "monitoring", "alert*", "sre", "logs", "log analysis", "runbook*",
+            "on-call", "root cause", "postmortem*", "telemetry", "opentelemetry", "prometheus", "grafana"]
+
+# ---------------------------------------------------------------- discovery
+[discovery]
+max_repos = 100              # repos walked per run (collections always included)
+min_stars = 10               # for repos found by search; collections are exempt
+aggregator_threshold = 200   # a non-collection repo with more skills is an aggregator: only search-matched folders count
+exclude = ["awesome", "crypto", "trading", "jailbreak", "airdrop", "nsfw", "casino", "leaked", "prompt pack",
+           "100 days", "course", "tutorial"]
+
+# Known collections, walked in full every run. Missing repos are reported, not fatal.
+collections = [
+  "anthropics/skills",
+  "openai/skills",
+  "obra/superpowers",
+  "huggingface/skills",
+  "google-gemini/gemini-skills",
+  "dbt-labs/dbt-agent-skills",
+  "wshobson/agents",
+  "cursor/plugins",
+  "mattpocock/skills",
+]
+
+# Repo searches (sorted by stars).
+repo_queries = [
+  "topic:agent-skills",
+  "topic:claude-skills",
+  "topic:claude-code-skills",
+  "topic:codex-skills",
+  "topic:gemini-cli-skills",
+]
+
+# Code searches: each runs as `filename:SKILL.md <term>` (10 per minute, token required).
+code_terms = [
+  "dbt", "iceberg", "\"data pipeline\"", "airflow OR dagster", "duckdb", "spark", "snowflake OR databricks",
+  "bigquery", "\"data model\"", "\"data contract\"", "\"semantic layer\"", "ontology", "\"knowledge graph\"",
+  "\"data governance\" OR lineage", "evals OR evaluation", "RAG OR retrieval", "\"spec-driven\" OR specification",
+  "\"code review\"", "\"test plan\" OR qa", "pdf OR ocr", "\"document extraction\" OR invoice", "transcription OR speech",
+  "incident OR postmortem", "observability OR opentelemetry", "\"root cause\" OR runbook",
+  "org:dbt-labs", "org:databricks", "org:snowflake-labs", "org:langchain-ai", "org:run-llama", "org:astronomer",
+  "org:elastic", "org:grafana",
+]
+
+# ---------------------------------------------------------------- security gate
+[gate]
+max_files = 60
+max_text_bytes = 400000
+
+# ---------------------------------------------------------------- the owner's skills
+# Listed in "Built by Oleh": same security gate, never ranked, not counted against caps.
+# tested_on: agents the owner has personally confirmed (claude-code, codex, gemini-cli, antigravity, cursor, copilot).
+[[mine]]
+repo = "olehhrynyk/sdd-forge"
+path = "skills/standalone/black-box-qa"
+category = "ai-sdlc"
+tested_on = []

@@ -1,0 +1,380 @@
+{
+ "published": {
+  "https://anthropic.com/institute/scaling-agents": "2026-12-19",
+  "https://github.com/StanislavV01/pdfctx": "2026-12-19",
+  "https://github.com/mksglu/context-mode": "2026-12-19",
+  "https://hamel.dev/blog/posts/benchmarks": "2026-12-19",
+  "https://infoq.com/news/2026/12/ducklabs-db-scales": "2026-12-19"
+ },
+ "stars": {
+  "51bodila/all-uncensored-ai": {
+   "2026-12-19": 8036
+  },
+  "7788dev/PandaTv": {
+   "2026-12-19": 1429
+  },
+  "AlexsJones/llmfit": {
+   "2026-12-19": 41594
+  },
+  "ArnasDon/wacrm": {
+   "2026-12-19": 4999
+  },
+  "Aryan95614/anvil-rt": {
+   "2026-12-19": 160
+  },
+  "BaaRai/ARTEX": {
+   "2026-12-19": 46420
+  },
+  "BitterSecurity/Decepticon": {
+   "2026-12-19": 20209
+  },
+  "BradleyFarquharson/cohere-metal": {
+   "2026-12-19": 204
+  },
+  "DicSeek/gemlatch": {
+   "2026-12-19": 474
+  },
+  "EL4CTEO/fast-anything": {
+   "2026-12-19": 7916
+  },
+  "EL4CTEO/rust-blender-mcp": {
+   "2026-12-19": 1608
+  },
+  "Eas00000n/persona-loop": {
+   "2026-12-19": 188
+  },
+  "EveningStudy/verre": {
+   "2026-12-19": 196
+  },
+  "GTAI-1/flow-mcp": {
+   "2026-12-19": 1524
+  },
+  "Generated-Computers/GCPU": {
+   "2026-12-19": 343
+  },
+  "GoogleCloudPlatform/generative-ai": {
+   "2026-12-19": 18146
+  },
+  "Gradiated/grad": {
+   "2026-12-19": 1501
+  },
+  "HKUDS/Game-Anything": {
+   "2026-12-19": 8449
+  },
+  "HelixDB/helix-foundry": {
+   "2026-12-19": 2721
+  },
+  "INK-Q/agy-fast": {
+   "2026-12-19": 5977
+  },
+  "KKKKhazix/khazix-skills": {
+   "2026-12-19": 24238
+  },
+  "KeygraphHQ/shannon": {
+   "2026-12-19": 54876
+  },
+  "Leonxlnx/cinetic": {
+   "2026-12-19": 4512
+  },
+  "MANMAY01-bug/local-llm-chat-ui": {
+   "2026-12-19": 225
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+   "2026-12-19": 6391
+  },
+  "MaxInGaussian/all-in-1-swarm": {
+   "2026-12-19": 153
+  },
+  "MervinPraison/PraisonAI": {
+   "2026-12-19": 10556
+  },
+  "MiniMax-AI/minimax-code": {
+   "2026-12-19": 3911
+  },
+  "NVIDIA-NeMo/Nemotron": {
+   "2026-12-19": 2705
+  },
+  "NVlabs/nanolize": {
+   "2026-12-19": 1495
+  },
+  "NousResearch/hermes-agent": {
+   "2026-12-19": 274383
+  },
+  "NousResearch/hermes-agent-self-evolution": {
+   "2026-12-19": 6012
+  },
+  "O2eg/prompt-and-agent-engineering": {
+   "2026-12-19": 1043
+  },
+  "ObsidianPacker/Stirling-PDF": {
+   "2026-12-19": 200
+  },
+  "PopostAI/popost": {
+   "2026-12-19": 5433
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "2026-12-19": 9865
+  },
+  "Richard5087/taste-atlas": {
+   "2026-12-19": 189
+  },
+  "RinDig/icm-architect": {
+   "2026-12-19": 13513
+  },
+  "RitOnchain/100x-claude-engineer": {
+   "2026-12-19": 200
+  },
+  "StanislavV01/pdfctx": {
+   "2026-12-19": 803
+  },
+  "Steelman-Labs/dexter": {
+   "2026-12-19": 307
+  },
+  "Valen-Team/open-skydive": {
+   "2026-12-19": 405
+  },
+  "Wan-Video/Wan2.2": {
+   "2026-12-19": 20278
+  },
+  "Wei-Shaw/sub2api": {
+   "2026-12-19": 47752
+  },
+  "abhinavxd/libredesk": {
+   "2026-12-19": 5457
+  },
+  "aldinokemal/go-whatsapp-web-multidevice": {
+   "2026-12-19": 5267
+  },
+  "alesha-pro/llm.asm": {
+   "2026-12-19": 8945
+  },
+  "andrewngcanton-gif/MCP-SuperAssistant-G": {
+   "2026-12-19": 973
+  },
+  "anthropics/claude-cookbooks": {
+   "2026-12-19": 56494
+  },
+  "aporiafox/AI-Xue": {
+   "2026-12-19": 957
+  },
+  "arjun988/blender-skills": {
+   "2026-12-19": 8600
+  },
+  "charmbracelet/crush": {
+   "2026-12-19": 29765
+  },
+  "clipy-recorder/clipy": {
+   "2026-12-19": 4174
+  },
+  "clipy-recorder/video-to-markdown": {
+   "2026-12-19": 507
+  },
+  "codeWithNitish01/OpenUltron": {
+   "2026-12-19": 1709
+  },
+  "contrastdata/lakeserve": {
+   "2026-12-19": 168
+  },
+  "corpdock-ai/corpdock": {
+   "2026-12-19": 203
+  },
+  "cube-js/cube": {
+   "2026-12-19": 21556
+  },
+  "datawhalechina/every-embodied": {
+   "2026-12-19": 4801
+  },
+  "davidondrej/cloudroom": {
+   "2026-12-19": 2778
+  },
+  "dreamshiftdev/dreamshift": {
+   "2026-12-19": 217
+  },
+  "duzhenxun/pop-agent": {
+   "2026-12-19": 168
+  },
+  "egotv/open-cascade": {
+   "2026-12-19": 161
+  },
+  "erkamyaman/safe-anything": {
+   "2026-12-19": 1297
+  },
+  "erkamyaman/sleepytoken": {
+   "2026-12-19": 2241
+  },
+  "experientiallabs/experiential": {
+   "2026-12-19": 24433
+  },
+  "fastai/fastbook": {
+   "2026-12-19": 25597
+  },
+  "forcedotcom/sf-skills": {
+   "2026-12-19": 1778
+  },
+  "ftooling/fcode": {
+   "2026-12-19": 178
+  },
+  "future-agi/future-agi": {
+   "2026-12-19": 3136
+  },
+  "future-agi/omega": {
+   "2026-12-19": 2114
+  },
+  "garrytan/gstack": {
+   "2026-12-19": 144920
+  },
+  "gary23w/f-ck_data_brokers": {
+   "2026-12-19": 10756
+  },
+  "gogoymh/ontology-anything": {
+   "2026-12-19": 1268
+  },
+  "google-gemini/gemini-skills": {
+   "2026-12-19": 6746
+  },
+  "googlecolab/colab-mcp": {
+   "2026-12-19": 1984
+  },
+  "grafana/alloy": {
+   "2026-12-19": 3781
+  },
+  "heygen-com/hyperframes": {
+   "2026-12-19": 110325
+  },
+  "hindsightai/hindsight": {
+   "2026-12-19": 74928
+  },
+  "infinitary-labs/infinitary-apps": {
+   "2026-12-19": 1644
+  },
+  "iw4p/ketab-ocr": {
+   "2026-12-19": 293
+  },
+  "jakevdp/PythonDataScienceHandbook": {
+   "2026-12-19": 50597
+  },
+  "jesdga95/basalt": {
+   "2026-12-19": 8419
+  },
+  "k7airos/PastePlus": {
+   "2026-12-19": 207
+  },
+  "kgateway-dev/kgateway": {
+   "2026-12-19": 5780
+  },
+  "koala73/worldmonitor": {
+   "2026-12-19": 95649
+  },
+  "langbot-app/LangBot": {
+   "2026-12-19": 25943
+  },
+  "lymvista/DeskDive": {
+   "2026-12-19": 3682
+  },
+  "magnitudedev/magnitude": {
+   "2026-12-19": 22579
+  },
+  "mirabase/mirabase": {
+   "2026-12-19": 869
+  },
+  "mksglu/context-mode": {
+   "2026-12-19": 42675
+  },
+  "monid-ai/monid": {
+   "2026-12-19": 6008
+  },
+  "mostlygeek/llama-swap": {
+   "2026-12-19": 6537
+  },
+  "mrnote-ai/MRNote": {
+   "2026-12-19": 3614
+  },
+  "nagisanzenin/nonhuman": {
+   "2026-12-19": 283
+  },
+  "netbirdio/netbird": {
+   "2026-12-19": 31917
+  },
+  "netease-youdao/LobsterAI": {
+   "2026-12-19": 6791
+  },
+  "nexu-io/opengame": {
+   "2026-12-19": 7233
+  },
+  "nexu-io/opentv": {
+   "2026-12-19": 1538
+  },
+  "nmjfry/active-vision-transformers": {
+   "2026-12-19": 166
+  },
+  "openai/codex": {
+   "2026-12-19": 139127
+  },
+  "openai/openai-cookbook": {
+   "2026-12-19": 78483
+  },
+  "pibotspace/PiBot": {
+   "2026-12-19": 1021
+  },
+  "qianyiai/KuroCat": {
+   "2026-12-19": 3520
+  },
+  "quensol/MaaDeltaForce": {
+   "2026-12-19": 203
+  },
+  "rasbt/LLMs-from-scratch": {
+   "2026-12-19": 110184
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "2026-12-19": 73895
+  },
+  "sherwinvishesh/Intelligent-Model-Router": {
+   "2026-12-19": 980
+  },
+  "shiyu-coder/Kronos": {
+   "2026-12-19": 50206
+  },
+  "sol1560/Captae": {
+   "2026-12-19": 2546
+  },
+  "sous-labs/songe": {
+   "2026-12-19": 1353
+  },
+  "stablyai/orca": {
+   "2026-12-19": 195406
+  },
+  "superplanehq/superplane": {
+   "2026-12-19": 10598
+  },
+  "thebigseadev/shanflow": {
+   "2026-12-19": 160
+  },
+  "unslothai/unsloth": {
+   "2026-12-19": 84670
+  },
+  "vllm-project/semantic-router": {
+   "2026-12-19": 6774
+  },
+  "vshulcz/deja-vu": {
+   "2026-12-19": 1949
+  },
+  "walidboulanouar/freefall": {
+   "2026-12-19": 31984
+  },
+  "wangyinbo-gif/zh-book-pipeline": {
+   "2026-12-19": 401
+  },
+  "warpdotdev/open-factory-spec": {
+   "2026-12-19": 1678
+  },
+  "weave-os/router": {
+   "2026-12-19": 6517
+  },
+  "wrong-nebula/sculta": {
+   "2026-12-19": 32647
+  },
+  "wshobson/agents": {
+   "2026-12-19": 43939
+  }
+ }
+}

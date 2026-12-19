@@ -1,0 +1,868 @@
+{
+ "updated": "2026-12-19",
+ "note": "First shelf: 17 skills across six categories, from dbt Labs, Astronomer, Databricks, Grafana, Monte Carlo, LangChain, Anthropic, Matt Pocock, pstack and community authors, plus one skill by Oleh. 29 candidates went through the security gate and 28 were read in full.",
+ "panel": {
+  "advocates": [
+   "Claude Opus 5.5",
+   "Gemini 4 Neon"
+  ],
+  "judge": "GPT-6.3 Astra",
+  "consistency": {
+   "ai-engineering": {
+    "codex": 1.0
+   },
+   "ai-sdlc": {
+    "codex": 1.0
+   },
+   "data-engineering": {
+    "codex": 1.0
+   },
+   "data-architecture": {
+    "codex": 1.0
+   },
+   "document-ai": {
+    "codex": 1.0
+   },
+   "aiops": {
+    "codex": 1.0
+   }
+  }
+ },
+ "stats": {
+  "repos_scanned": 86,
+  "skills_found": 95303,
+  "candidates": 738,
+  "gated": 29,
+  "deep_read": 28,
+  "comparisons": 36
+ },
+ "changes": [
+  {
+   "type": "added",
+   "id": "langchain-ai/langchain-skills:skills/langchain-agent-experiments",
+   "name": "langchain-agent-experiments",
+   "reason": "joined AI engineering"
+  },
+  {
+   "type": "added",
+   "id": "ericrisco/rsc-harness:skills/rag",
+   "name": "rag",
+   "reason": "joined AI engineering"
+  },
+  {
+   "type": "added",
+   "id": "obra/superpowers:skills/systematic-debugging",
+   "name": "systematic-debugging",
+   "reason": "joined AI SDLC"
+  },
+  {
+   "type": "added",
+   "id": "obra/superpowers:skills/writing-plans",
+   "name": "writing-plans",
+   "reason": "joined AI SDLC"
+  },
+  {
+   "type": "added",
+   "id": "mattpocock/skills:skills/productivity/grilling",
+   "name": "grilling",
+   "reason": "joined AI SDLC"
+  },
+  {
+   "type": "added",
+   "id": "cursor/plugins:pstack/skills/arena",
+   "name": "arena",
+   "reason": "joined AI SDLC"
+  },
+  {
+   "type": "added",
+   "id": "dbt-labs/dbt-agent-skills:skills/dbt/skills/adding-dbt-unit-test",
+   "name": "adding-dbt-unit-test",
+   "reason": "joined Data engineering"
+  },
+  {
+   "type": "added",
+   "id": "gordonmurray/data-engineering-skills:iceberg",
+   "name": "iceberg",
+   "reason": "joined Data engineering"
+  },
+  {
+   "type": "added",
+   "id": "astronomer/agents:skills/migrating-airflow-2-to-3",
+   "name": "migrating-airflow-2-to-3",
+   "reason": "joined Data engineering"
+  },
+  {
+   "type": "added",
+   "id": "dbt-labs/dbt-agent-skills:skills/dbt/skills/building-dbt-semantic-layer",
+   "name": "building-dbt-semantic-layer",
+   "reason": "joined Data architecture"
+  },
+  {
+   "type": "added",
+   "id": "databricks/databricks-agent-skills:skills/databricks-unity-catalog",
+   "name": "databricks-unity-catalog",
+   "reason": "joined Data architecture"
+  },
+  {
+   "type": "added",
+   "id": "astronomer/agents:skills/creating-openlineage-extractors",
+   "name": "creating-openlineage-extractors",
+   "reason": "joined Data architecture"
+  },
+  {
+   "type": "added",
+   "id": "KalarisLabs/research-agent-skills:skills/markitdown",
+   "name": "markitdown",
+   "reason": "joined Document AI"
+  },
+  {
+   "type": "added",
+   "id": "anthropics/skills:skills/pdf",
+   "name": "pdf",
+   "reason": "joined Document AI"
+  },
+  {
+   "type": "added",
+   "id": "grafana/gcx:claude-plugin/skills/debug-with-grafana",
+   "name": "debug-with-grafana",
+   "reason": "joined AIOps"
+  },
+  {
+   "type": "added",
+   "id": "monte-carlo-data/mc-agent-toolkit:skills/analyze-root-cause",
+   "name": "monte-carlo-analyze-root-cause",
+   "reason": "joined AIOps"
+  },
+  {
+   "type": "added",
+   "id": "wshobson/agents:plugins/observability-monitoring/skills/slo-implementation",
+   "name": "slo-implementation",
+   "reason": "joined AIOps"
+  }
+ ],
+ "skills": [
+  {
+   "id": "langchain-ai/langchain-skills:skills/langchain-agent-experiments",
+   "repo": "langchain-ai/langchain-skills",
+   "path": "skills/langchain-agent-experiments",
+   "commit": "0bcf6cae1656b34312d653cbed319982fee79e46",
+   "tree": "779690da09c9c485331541f783b9679349dc8cae",
+   "name": "langchain-agent-experiments",
+   "category": "ai-engineering",
+   "license": "MIT",
+   "stars": 1398,
+   "what": "Guide for testing agents and LLM apps offline in LangSmith: building assertion-based datasets with the langsmith CLI, writing target functions and code/LLM/graph evaluators, aligning judges with human labels, running and comparing experiments, and diagnosing poor scores.",
+   "why": "Encodes practical eval craft: inspect real traces before building, assertions over copied outputs, code checks before LLM judges, versioned datasets, judge calibration against human labels, and a read-only diagnosis workflow with concrete CLI commands.",
+   "use_when": "You are setting up or debugging offline evaluations for a LangChain/LangGraph or other agent in LangSmith, or need to compare versions before shipping.",
+   "watch_out": "LangSmith-specific and dependent on a current langsmith CLI; adds a --skill usage-tracking flag to commands and may self-update the CLI. Graph evaluator API is experimental and model ids may date quickly.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "1.4k★ repo",
+    "4 files",
+    "score 21/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "ericrisco/rsc-harness:skills/rag",
+   "repo": "ericrisco/rsc-harness",
+   "path": "skills/rag",
+   "commit": "6e6b4c193053dcb6b933a66c8b86327e55c3ffcc",
+   "tree": "20f4d01bc7bf292caf3204163049e84f6a4fde55",
+   "name": "rag",
+   "category": "ai-engineering",
+   "license": "MIT",
+   "stars": 743,
+   "what": "Guide to building a RAG pipeline: heading-aware chunking with stable ids, optional contextual retrieval, hybrid dense + BM25 search fused with RRF, cross-encoder reranking (~150 to ~20), a grounding prompt that cites chunk ids and refuses, and a RAGAS eval gate in CI.",
+   "why": "Sets a clear order for debugging (context recall, then precision, then prompt, then generation settings), includes working snippets for RRF, reranking and grounding, sets concrete metric thresholds, and says which concerns belong to neighbouring skills.",
+   "use_when": "Building grounded Q&A over your own documents, or fixing a RAG system that retrieves the right document but still gives wrong, invented or unmeasured answers.",
+   "watch_out": "It points to sibling rsc-harness skills (vector-db, embeddings-search, document-processing) for store tuning and ingestion; installed alone, those handoffs are missing. Examples assume Cohere and Anthropic APIs.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "runs-scripts"
+   ],
+   "signals": [
+    "743★ repo",
+    "6 files",
+    "score 18/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": "codex"
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "obra/superpowers:skills/systematic-debugging",
+   "repo": "obra/superpowers",
+   "path": "skills/systematic-debugging",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "tree": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
+   "name": "systematic-debugging",
+   "category": "ai-sdlc",
+   "license": "MIT",
+   "stars": 340663,
+   "what": "A four-phase debugging process: investigate the root cause, compare with working code, test one hypothesis at a time, then fix with a failing test first. Includes guides on backward call-stack tracing, layered validation and condition-based waiting, plus a script to find which test pollutes state.",
+   "why": "It stops the agent from making guess-and-check fixes, and it gives concrete stop rules, such as questioning the architecture after three failed fixes. The worked examples come from a real flaky-test investigation, and the bisection script is short and easy to read.",
+   "use_when": "A test fails, a build breaks, behaviour is unexpected or tests are flaky, and you want the agent to find the cause before it changes code, especially after quick fixes have already failed.",
+   "watch_out": "It is general debugging guidance with Node/TypeScript examples, not AI or data specific. It points to two sibling superpowers skills, and find-polluter.sh assumes `npm test <file>` runs a single test file.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "runs-scripts"
+   ],
+   "signals": [
+    "340.7k★ repo",
+    "6 files",
+    "score 21/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": "codex"
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "obra/superpowers:skills/writing-plans",
+   "repo": "obra/superpowers",
+   "path": "skills/writing-plans",
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "tree": "b4f9294a1913af5a817e8915022a88033b40bc1c",
+   "name": "writing-plans",
+   "category": "ai-sdlc",
+   "license": "MIT",
+   "stars": 340663,
+   "what": "Turns a spec into a written implementation plan: a file map, then small TDD tasks, each with exact files, interfaces, a failing test, run commands with expected output, and a commit step. Ends with a self-review checklist and hands off for execution.",
+   "why": "Gives a clear rule for what a step must contain (exact signatures, test assertions, spec values, nothing more), plus checks for spec coverage, type consistency across tasks, untested failure modes and plan length, so plans stay unambiguous without turning into the code itself.",
+   "use_when": "You have a spec or requirements for a multi-step coding task and want a reviewable, task-by-task plan before anyone writes code, especially when another agent or subagent will implement it.",
+   "watch_out": "Built to work with other superpowers skills (subagent-driven-development, executing-plans, worktrees) and saves under docs/superpowers/plans by default. It covers general software planning, not AI or data work specifically.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "340.7k★ repo",
+    "1 file",
+    "score 18/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "mattpocock/skills:skills/productivity/grilling",
+   "repo": "mattpocock/skills",
+   "path": "skills/productivity/grilling",
+   "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+   "tree": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
+   "name": "grilling",
+   "category": "ai-sdlc",
+   "license": "MIT",
+   "stars": 352565,
+   "what": "An interview method for stress-testing a plan or decision. The agent maps choices as a design tree and asks every currently answerable question in numbered rounds, each with a recommended answer, until no open branch remains.",
+   "why": "Asking only questions whose prerequisites are settled avoids guessing and wasted rounds. The agent looks up facts itself and leaves only decisions to the user. It has a clear done condition and waits for confirmation before acting.",
+   "use_when": "You want a design, architecture or pipeline plan challenged and its open decisions surfaced before anyone builds it.",
+   "watch_out": "General-purpose rather than AI/data-specific, with no evals. Sessions can run many rounds, and the sub-agent fact lookups add token cost.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "documented",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "352.6k★ repo",
+    "2 files",
+    "score 19/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 3,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "cursor/plugins:pstack/skills/arena",
+   "repo": "cursor/plugins",
+   "path": "pstack/skills/arena",
+   "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
+   "tree": "817d869a7b0080e9c13871da8fa7166a70ff496a",
+   "name": "arena",
+   "category": "ai-sdlc",
+   "license": "MIT",
+   "stars": 26324,
+   "what": "Runs the same task through several parallel subagents on different models, has a judge from another vendor score them on a rubric, picks the best candidate as a base, then hand-ports the strongest parts of the others into it and verifies the result.",
+   "why": "Turns 'try a few and pick one' into a disciplined process: a written rubric, a cross-vendor judge to check bias, a rule to re-frame instead of averaging divergent results, and a synthesis note recording the base, grafts and verification.",
+   "use_when": "A non-trivial artifact (design, module, document) where one attempt could lock in the wrong shape and comparing several independent drafts is worth the extra cost.",
+   "watch_out": "Built for Cursor: hard-coded model slugs, a ~/.cursor rules file and sibling pstack skills it does not ship. Costs several model runs per task. Manual invocation only.",
+   "compat": {
+    "claude-code": "partial",
+    "codex": "partial",
+    "gemini-cli": "partial",
+    "antigravity": "partial",
+    "cursor": "documented",
+    "copilot": "partial"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "26.3k★ repo",
+    "1 file",
+    "score 17/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 4,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "dbt-labs/dbt-agent-skills:skills/dbt/skills/adding-dbt-unit-test",
+   "repo": "dbt-labs/dbt-agent-skills",
+   "path": "skills/dbt/skills/adding-dbt-unit-test",
+   "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+   "tree": "b38ec4af3fb5998f0a6a108ff90a1d97c17331a8",
+   "name": "adding-dbt-unit-test",
+   "category": "data-engineering",
+   "license": "Apache-2.0",
+   "stars": 796,
+   "what": "Guides an agent in writing dbt unit tests in YAML: mocking each ref/source input, setting expected rows, choosing dict, csv or sql formats, and handling incremental, ephemeral and versioned models, macro/var overrides, and per-warehouse data-type caveats.",
+   "why": "Written by dbt Labs and closely tracks dbt's own unit-test rules: which models can be tested, when sql format is required, is_incremental and dbt_utils.star overrides, BigQuery STRUCT and Redshift CTE limits. A clear build-first workflow and a common-mistakes table help avoid typical errors.",
+   "use_when": "Adding unit tests to a dbt SQL model, writing a test-first fix for a reported bug, or locking in complex logic (regex, date math, window functions, incremental filters) before a refactor.",
+   "watch_out": "The optional `--empty` step overwrites upstream tables with zero-row versions; prefer `dbt build --select model`. A few examples contain small errors (a malformed SQL fixture, wrong file label), so check generated YAML.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "796★ repo",
+    "14 files",
+    "score 20/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "gordonmurray/data-engineering-skills:iceberg",
+   "repo": "gordonmurray/data-engineering-skills",
+   "path": "iceberg",
+   "commit": "4d8f5115d17a702f6d111667b7ca22ace71b1cc7",
+   "tree": "4ccb4a166fd2daf808792539d8f189202652e735",
+   "name": "iceberg",
+   "category": "data-engineering",
+   "license": "MIT",
+   "stars": 78,
+   "what": "One-file guide to designing, migrating and maintaining Apache Iceberg tables across Spark, Flink, Trino, Athena, Snowflake and common catalogs: dated version facts, inspect-first steps, decision rules, safety rules for destructive maintenance, and post-change checks.",
+   "why": "Has the agent read metadata tables before acting, treats a v2-to-v3 upgrade as a compatibility event, gates snapshot expiry, orphan cleanup and DROP TABLE behind confirmation, and requires before/after evidence after compaction or upgrades.",
+   "use_when": "Working on Iceberg schema or partition evolution, format v3 upgrades, catalog choice, time travel or rollback, compaction, snapshot expiry, orphan file cleanup, or slow planning and metadata bloat.",
+   "watch_out": "Version and engine-support facts are dated November 2026 and will go stale; recheck the linked sources. Brief guidance with no scripts or examples, so engine-specific syntax comes from the model.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "78★ repo",
+    "1 file",
+    "score 21/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "astronomer/agents:skills/migrating-airflow-2-to-3",
+   "repo": "astronomer/agents",
+   "path": "skills/migrating-airflow-2-to-3",
+   "commit": "30333d303393aa08f6b251c71998374ad5c61576",
+   "tree": "747303224975309f910b624d786ef4d3d3f23751",
+   "name": "migrating-airflow-2-to-3",
+   "category": "data-engineering",
+   "license": "Apache-2.0",
+   "stars": 469,
+   "what": "A step-by-step guide for moving Airflow 2.x DAG code to Airflow 3: run Ruff's AIR rules, then work through a manual checklist covering metadata DB access, imports, context keys, XCom, datasets-to-assets, REST API v2, config keys and CLI flags.",
+   "why": "From Astronomer, a major Airflow vendor. It collects breaking changes that are easy to miss (ORM access blocked in tasks, cron timetable semantics, .airflowignore glob syntax, DAG.tags as a set) with before/after code and config mappings.",
+   "use_when": "You are upgrading an Airflow 2 project to 3.x, or fixing import, context or API errors after an upgrade.",
+   "watch_out": "It runs Ruff with --unsafe-fixes across the repo, so start from a clean git tree. Some advice is Astro-specific, and version details (3.0 vs 3.1 vs 3.2) need checking against your target release.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "469★ repo",
+    "5 files",
+    "score 19/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 3,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "dbt-labs/dbt-agent-skills:skills/dbt/skills/building-dbt-semantic-layer",
+   "repo": "dbt-labs/dbt-agent-skills",
+   "path": "skills/dbt/skills/building-dbt-semantic-layer",
+   "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+   "tree": "88a471ae82504a8acfb060d268e5a3eb859ed0a0",
+   "name": "building-dbt-semantic-layer",
+   "category": "data-architecture",
+   "license": "Apache-2.0",
+   "stars": 796,
+   "what": "dbt Labs' guide for writing dbt Semantic Layer YAML: semantic models, entities, dimensions, the five MetricFlow metric types and time spines. It detects whether the project uses the legacy (Core 1.6-1.11) or latest (Core 1.12+/Fusion) spec and routes to a full reference for each.",
+   "why": "Written by the dbt maintainers, it encodes spec differences, filter rules and pitfalls models often get wrong, gives copyable YAML for both specs, and sets a clear done criterion: work is not finished until `dbt parse` and `dbt sl validate` or `mf validate-configs` pass.",
+   "use_when": "Adding or changing semantic models, metrics, dimensions, entities or time spines in a dbt project, including deciding between legacy and latest YAML spec or migrating between them.",
+   "watch_out": "Runs dbt commands against your warehouse and may offer an unpinned `uvx dbt-autofix` migration. Time-spine SQL is Snowflake-flavoured and the yearly example ends in 2025, so adjust dates and syntax.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "796★ repo",
+    "5 files",
+    "score 22/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "databricks/databricks-agent-skills:skills/databricks-unity-catalog",
+   "repo": "databricks/databricks-agent-skills",
+   "path": "skills/databricks-unity-catalog",
+   "commit": "1f9e5ae4624be47ec621521f9f041cb810df8371",
+   "tree": "457218b7fdf1bf6c9b8d8bda63509fdd545956c3",
+   "name": "databricks-unity-catalog",
+   "category": "data-architecture",
+   "license": "Databricks License",
+   "stars": 443,
+   "what": "Official Databricks skill for Unity Catalog: GRANT/REVOKE and the privilege model, ownership, row filters and column masks, storage credentials and external locations, catalog/schema/table DDL, system-table queries (audit, lineage, billing), volume files, data profiling and connection secrets.",
+   "why": "Written by the vendor with real operational detail: traversal privileges needed alongside SELECT, why SHOW GRANTS can silently return a partial list, slow information_schema views on large metastores, SDK version pitfalls, and secret-handling rules that keep values out of transcripts.",
+   "use_when": "You are granting or auditing access in a Databricks workspace, setting up row/column security or external storage, querying system tables for audit, lineage or cost, or managing files in /Volumes.",
+   "watch_out": "Needs the databricks CLI and workspace credentials, and runs real GRANT/DROP/rm commands with no general confirm step. Licence is 'Other' (likely Databricks-only use). Some CLI subcommands are experimental or version-dependent.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "documented",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "443★ repo",
+    "12 files",
+    "score 21/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "astronomer/agents:skills/creating-openlineage-extractors",
+   "repo": "astronomer/agents",
+   "path": "skills/creating-openlineage-extractors",
+   "commit": "30333d303393aa08f6b251c71998374ad5c61576",
+   "tree": "6633b754edd98142f857c01607b74849c93fb93b",
+   "name": "creating-openlineage-extractors",
+   "category": "data-architecture",
+   "license": "Apache-2.0",
+   "stars": 469,
+   "what": "Guide for adding OpenLineage lineage to Airflow operators: when to use operator methods, custom extractors or inlets/outlets, with code templates for extractors, registration via airflow.cfg or env var, precedence rules, common pitfalls and a unit test pattern.",
+   "why": "From Astronomer, the main commercial Airflow vendor. It gives a clear decision table (prefer get_openlineage_facets_* methods over extractors), the extraction lifecycle hooks, and current provider import paths, which base models often get wrong or mix with legacy APIs.",
+   "use_when": "You need lineage from an Airflow operator without built-in OpenLineage support, want runtime or column-level lineage, or are writing get_openlineage_facets_* methods on your own operator.",
+   "watch_out": "Instructions only, with no tests. Some examples are simplified and a little inconsistent (SQL parsing stub, namespace format, test assertion), so check them against the Airflow provider docs. One section is specific to Astro.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "469★ repo",
+    "1 file",
+    "score 18/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 3,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "KalarisLabs/research-agent-skills:skills/markitdown",
+   "repo": "KalarisLabs/research-agent-skills",
+   "path": "skills/markitdown",
+   "commit": "bfae64b1ed7c07e217021f8127026aac1e0691fe",
+   "tree": "f3230218cfbb770819fa89d128a980f361930d05",
+   "name": "markitdown",
+   "category": "document-ai",
+   "license": "MIT (skill file)",
+   "stars": 296,
+   "what": "Guide to Microsoft MarkItDown 0.1.6 for turning PDF, Word, PowerPoint, Excel, HTML, CSV, EPUB and ZIP files into Markdown, with scripts for batch and literature-folder conversion, plus coverage of the OCR plugin, Azure extraction and the MCP server.",
+   "why": "Pins exact versions, corrects common wrong claims (no local OCR, JPEG/PNG only), and gives concrete security rules: narrow APIs, SSRF and archive limits, opt-in plugins, and approval before data leaves the machine. Batch scripts skip symlinks and write provenance.",
+   "use_when": "Preparing documents or paper collections as Markdown for LLM or RAG ingestion, converting uploaded bytes, choosing an OCR path for scanned PDFs, or exposing conversion to a local agent over MCP.",
+   "watch_out": "Tied to MarkItDown 0.1.6 and needs Python packages installed. OCR, Azure, audio and URL paths send content to outside services. Output is text structure, not layout: no page coordinates, and tables and reading order need checking.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "runs-scripts"
+   ],
+   "signals": [
+    "296★ repo",
+    "11 files",
+    "score 20/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": "codex"
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "anthropics/skills:skills/pdf",
+   "repo": "anthropics/skills",
+   "path": "skills/pdf",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "tree": "ff7f37394819e5fa311324f953e3c0053a12309d",
+   "name": "pdf",
+   "category": "document-ai",
+   "license": "Apache-2.0",
+   "stars": 209683,
+   "what": "Guide to PDF work in Python and the command line: text and table extraction with pdfplumber, merge/split/rotate/encrypt with pypdf and qpdf, creation with reportlab, OCR, plus scripts for filling fillable and non-fillable PDF forms.",
+   "why": "The form-filling workflow is the strong part: scripts extract field IDs or label coordinates, validate bounding boxes, fill via fields or annotations, then render pages to check placement. Useful library picks and gotchas, e.g. no Unicode subscripts in reportlab.",
+   "use_when": "You need an agent to extract text or tables from PDFs, assemble or secure PDF files, generate PDF reports, or fill in a PDF form accurately.",
+   "watch_out": "Dependencies are not declared: pypdf, pdfplumber, reportlab, pdf2image with poppler, tesseract, qpdf and ImageMagick must be installed beforehand. Visual form filling relies on the agent reading page images.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "runs-scripts"
+   ],
+   "signals": [
+    "209.7k★ repo",
+    "12 files",
+    "score 19/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": "codex"
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "grafana/gcx:claude-plugin/skills/debug-with-grafana",
+   "repo": "grafana/gcx",
+   "path": "claude-plugin/skills/debug-with-grafana",
+   "commit": "bf6c26b0ea59771917ce87c4e425eb7b89c0a559",
+   "tree": "1ac41526d49543b3a159b111a778e6909837fd5e",
+   "name": "debug-with-grafana",
+   "category": "aiops",
+   "license": "Apache-2.0",
+   "stars": 873,
+   "what": "Grafana's skill for investigating incidents with the gcx CLI: metrics, logs, traces and profiles. It starts from alerts, dashboard links or trace IDs, builds PromQL, LogQL and TraceQL queries, and compares a failing trace with baseline traces.",
+   "why": "It is written by Grafana and goes well beyond syntax. It covers ratio and histogram aggregation, sampling and coverage limits, picking a fair trace baseline, and when to stop. It keeps the agent read-only and makes it report what evidence it lacks.",
+   "use_when": "You are debugging errors, latency or regressions in services that send telemetry to Grafana (Prometheus/Mimir, Loki, Tempo, Pyroscope) and you have gcx set up.",
+   "watch_out": "You need gcx and Grafana credentials. Trace baseline and diff are experimental, and diff works only on Grafana Cloud. Alert-rule and Error Tracking work hands off to sibling gcx skills that are not part of this one.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "873★ repo",
+    "6 files",
+    "score 21/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 1,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "monte-carlo-data/mc-agent-toolkit:skills/analyze-root-cause",
+   "repo": "monte-carlo-data/mc-agent-toolkit",
+   "path": "skills/analyze-root-cause",
+   "commit": "117448fb1a9659af3daf79922499c742835073e0",
+   "tree": "831ecef57e638194c7fff14aa05edd59fdd17017",
+   "name": "monte-carlo-analyze-root-cause",
+   "category": "aiops",
+   "license": "Apache-2.0",
+   "stars": 98,
+   "what": "A step-by-step playbook for finding the root cause of data incidents with Monte Carlo's MCP tools: alert intake, lineage blast radius, upstream checks, ETL and query-change analysis, and optional SQL profiling. It ends by matching the evidence against a catalogue of known root causes.",
+   "why": "It covers each incident type (freshness, volume, schema, ETL, query change, field drift) with a concrete sequence of tool calls. It runs Monte Carlo's Troubleshooting Agent alongside the manual checks and says how to merge or contrast the two results. It forbids inventing numbers.",
+   "use_when": "Your team uses Monte Carlo and you need to find out why a table is stale, why its row count moved, why its schema changed, why a pipeline failed or why a field metric drifted, ideally starting from an alert or incident ID.",
+   "watch_out": "Only works with a Monte Carlo account and MCP server. When an incident UUID is present it starts the Troubleshooting Agent automatically, which uses paid Monte Carlo credits unless you say 'skip TSA'.",
+   "compat": {
+    "claude-code": "portable",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "98★ repo",
+    "11 files",
+    "score 19/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 2,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  },
+  {
+   "id": "wshobson/agents:plugins/observability-monitoring/skills/slo-implementation",
+   "repo": "wshobson/agents",
+   "path": "plugins/observability-monitoring/skills/slo-implementation",
+   "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+   "tree": "035835cc35bf861229bdd0868c1e0e62759a2c74",
+   "name": "slo-implementation",
+   "category": "aiops",
+   "license": "MIT",
+   "stars": 43942,
+   "what": "Guide to defining SLIs, SLOs and error budgets with Prometheus: availability and latency SLI queries, recording rules, multi-window burn-rate alerts (14.4x/6x), an error budget policy and a Grafana dashboard layout.",
+   "why": "Keeps measured values, proposed targets and approved targets separate, refuses to treat example or inferred numbers as the SLO, and ships acceptance examples showing the expected write-up for each case.",
+   "use_when": "Setting reliability targets for a service, writing an SLO proposal for review, or adding error-budget and burn-rate alerting to Prometheus.",
+   "watch_out": "Example rules hardcode 99.9%/500ms thresholds and 28d rate windows; the days-to-exhaustion query and durability SLI are incorrect PromQL. Validate rules with promtool before use.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "portable",
+    "gemini-cli": "portable",
+    "antigravity": "portable",
+    "cursor": "portable",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "instructions-only"
+   ],
+   "signals": [
+    "43.9k★ repo",
+    "3 files",
+    "score 17/25"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": null
+   },
+   "rank": 3,
+   "status": "new",
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  }
+ ],
+ "mine": [
+  {
+   "id": "olehhrynyk/sdd-forge:skills/standalone/black-box-qa",
+   "repo": "olehhrynyk/sdd-forge",
+   "path": "skills/standalone/black-box-qa",
+   "commit": "7561823b3fca43057f3c3d83decbaad31b144f3b",
+   "tree": "c728483d5b9c6945ba72f2d77c43a06b9a08d860",
+   "name": "black-box-qa",
+   "category": "ai-sdlc",
+   "license": "MIT",
+   "stars": 0,
+   "what": "Report-only black-box QA for UI, API, data, semantic-layer and AI surfaces. It derives checks from requirements and contracts (OpenAPI, ODCS) and writes redacted findings to JSON and Markdown. Each finding needs 2/2 repro, and a read-only MCP server serves the findings.",
+   "why": "Bundles a zero-dependency Bun runner with real guardrails: loopback-only by default, read-only HTTP and SQL, redirect revalidation, and CLI-only opt-ins for mutations and external tools. It adds data-contract, semantic-layer and AI-eval checks that most QA prompts lack.",
+   "use_when": "You want independent, source-blind QA of a running app, API, database or AI endpoint against its requirements and contracts. Findings must be verified and redacted before they go to a coding agent.",
+   "watch_out": "The full runner needs Bun 1.3 or later; the no-Bun mode is prose-guided only. Use a least-privilege read-only DB role. --allow-external-runners runs Playwright specs and --allow-mcp-exec runs .mcp.json commands as trusted code.",
+   "compat": {
+    "claude-code": "documented",
+    "codex": "documented",
+    "gemini-cli": "portable",
+    "antigravity": "documented",
+    "cursor": "documented",
+    "copilot": "portable"
+   },
+   "capabilities": [
+    "runs-scripts",
+    "network"
+   ],
+   "signals": [
+    "12 files",
+    "score 18/25",
+    "needs Bun 1.3+"
+   ],
+   "review": {
+    "level": "read-in-full",
+    "date": "2026-12-19",
+    "second": "codex"
+   },
+   "tested_on": [],
+   "since": "2026-12-19",
+   "last_checked": "2026-12-19"
+  }
+ ],
+ "removed": []
+}

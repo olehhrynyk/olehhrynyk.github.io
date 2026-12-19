@@ -1,0 +1,529 @@
+# Sources for the weekly Tech Inbox.
+#
+# tier = "core"      every post in the window is a candidate
+# tier = "filtered"  a post is a candidate only if its title/summary matches [filter].keywords
+#                    (whole words, case-insensitive; a trailing * makes a prefix)
+# vendor = true      the blog sells a product; judges discount pure announcements
+#
+# Feed health was last checked on 2026-12-19. collect_feeds.py reports dead feeds on every run.
+
+[filter]
+keywords = [
+  "ai", "llm", "llms", "gpt", "claude", "gemini", "grok", "openai", "anthropic", "mcp",
+  "agent", "agents", "agentic", "rag", "retrieval", "embedding", "embeddings", "vector",
+  "inference", "fine-tun*", "eval", "evals", "evaluation", "benchmark", "open-weight", "small model",
+  "machine learning", "ml", "model", "models", "transformer", "multimodal", "copilot",
+  "coding agent", "spec-driven", "specification", "vibe coding", "prompt",
+  "data", "pipeline", "lakehouse", "warehouse", "iceberg", "delta lake", "parquet", "kafka",
+  "streaming", "spark", "flink", "duckdb", "dbt", "etl", "elt", "cdc", "schema",
+  "data contract", "catalog", "governance", "lineage", "semantic", "ontology", "knowledge graph",
+  "graph", "ocr", "document", "speech", "transcription", "aiops", "observability", "anomaly",
+]
+
+# ---------------------------------------------------------------- AI engineering
+[[feed]]
+name = "Simon Willison"
+url = "https://simonwillison.net/atom/everything/"
+tier = "core"
+area = "ai-engineering"
+
+[[feed]]
+name = "Latent Space"
+url = "https://www.latent.space/feed"
+tier = "core"
+area = "ai-engineering"
+
+[[feed]]
+name = "Interconnects"
+url = "https://www.interconnects.ai/feed"
+tier = "core"
+area = "models-research"
+
+[[feed]]
+name = "Hamel Husain"
+url = "https://hamel.dev/index.xml"
+tier = "core"
+area = "ai-engineering"
+
+[[feed]]
+name = "Eugene Yan"
+url = "https://eugeneyan.com/rss/"
+tier = "core"
+area = "ai-engineering"
+
+[[feed]]
+name = "Sebastian Raschka"
+url = "https://magazine.sebastianraschka.com/feed"
+tier = "core"
+area = "models-research"
+
+[[feed]]
+name = "Lil'Log"
+url = "https://lilianweng.github.io/index.xml"
+tier = "core"
+area = "models-research"
+
+[[feed]]
+name = "InfoQ AI, ML & Data Engineering"
+url = "https://feed.infoq.com/ai-ml-data-eng/"
+tier = "core"
+area = "ai-engineering"
+
+[[feed]]
+name = "Hacker News (300+ points)"
+url = "https://hnrss.org/best?points=300"
+tier = "filtered"
+area = "ai-engineering"
+
+# ---------------------------------------------------------------- Labs and models
+[[feed]]
+name = "OpenAI News"
+url = "https://openai.com/news/rss.xml"
+tier = "core"
+area = "models-research"
+vendor = true
+
+[[feed]]
+name = "Google DeepMind"
+url = "https://blog.google/technology/google-deepmind/rss/"
+tier = "core"
+area = "models-research"
+vendor = true
+
+[[feed]]
+name = "Google Research"
+url = "https://research.google/blog/rss/"
+tier = "core"
+area = "models-research"
+
+[[feed]]
+name = "Hugging Face Blog"
+url = "https://huggingface.co/blog/feed.xml"
+tier = "core"
+area = "models-research"
+
+[[feed]]
+name = "Hugging Face Daily Papers"
+url = "https://papers.takara.ai/api/feed"
+tier = "filtered"
+area = "models-research"
+
+# ---------------------------------------------------------------- Agents, RAG, graph
+[[feed]]
+name = "LangChain"
+url = "https://www.langchain.com/blog/rss.xml"
+tier = "core"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "Weaviate"
+url = "https://weaviate.io/blog/rss.xml"
+tier = "core"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "Neo4j"
+url = "https://neo4j.com/blog/feed/"
+tier = "filtered"
+area = "data-architecture"
+vendor = true
+
+# ---------------------------------------------------------------- AI SDLC and spec-driven
+[[feed]]
+name = "Martin Fowler"
+url = "https://martinfowler.com/feed.atom"
+tier = "core"
+area = "ai-sdlc"
+
+[[feed]]
+name = "GitHub Blog: AI & ML"
+url = "https://github.blog/ai-and-ml/feed/"
+tier = "core"
+area = "ai-sdlc"
+vendor = true
+
+[[feed]]
+name = "Addy Osmani"
+url = "https://addyo.substack.com/feed"
+tier = "core"
+area = "ai-sdlc"
+
+[[feed]]
+name = "The Pragmatic Engineer"
+url = "https://newsletter.pragmaticengineer.com/feed"
+tier = "filtered"
+area = "ai-sdlc"
+
+[[feed]]
+name = "Thoughtworks Insights"
+url = "https://www.thoughtworks.com/rss/insights.xml"
+tier = "filtered"
+area = "ai-sdlc"
+
+[[feed]]
+name = "8th Light"
+url = "https://8thlight.com/insights/feed/rss.xml"
+tier = "filtered"
+area = "ai-sdlc"
+
+# ---------------------------------------------------------------- AIOps
+[[feed]]
+name = "Charity Majors"
+url = "https://charity.wtf/feed/"
+tier = "filtered"
+area = "aiops"
+
+# ---------------------------------------------------------------- Data engineering and architecture
+[[feed]]
+name = "Data Engineering Weekly"
+url = "https://www.dataengineeringweekly.com/feed"
+tier = "core"
+area = "data-engineering"
+
+[[feed]]
+name = "Joe Reis"
+url = "https://joereis.substack.com/feed"
+tier = "core"
+area = "data-engineering"
+
+[[feed]]
+name = "Seattle Data Guy"
+url = "https://seattledataguy.substack.com/feed"
+tier = "core"
+area = "data-engineering"
+
+[[feed]]
+name = "Jack Vanlightly"
+url = "https://jack-vanlightly.com/blog?format=rss"
+tier = "core"
+area = "data-architecture"
+
+[[feed]]
+name = "Kai Waehner"
+url = "https://www.kai-waehner.de/feed/"
+tier = "core"
+area = "data-architecture"
+
+[[feed]]
+name = "Vladikk"
+url = "https://vladikk.com/index.xml"
+tier = "core"
+area = "data-architecture"
+
+[[feed]]
+name = "System Design Classroom"
+url = "https://newsletter.systemdesignclassroom.com/feed"
+tier = "filtered"
+area = "data-architecture"
+
+[[feed]]
+name = "DuckDB"
+url = "https://duckdb.org/feed.xml"
+tier = "core"
+area = "data-engineering"
+
+[[feed]]
+name = "MotherDuck"
+url = "https://motherduck.com/rss.xml"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "dbt Labs"
+url = "https://www.getdbt.com/blog/rss.xml"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "Dremio"
+url = "https://www.dremio.com/feed/"
+tier = "core"
+area = "data-architecture"
+vendor = true
+
+[[feed]]
+name = "Databricks"
+url = "https://databricks.com/feed"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "Confluent"
+url = "https://www.confluent.io/feed/"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "Aiven"
+url = "https://aiven.io/blog/feed.xml"
+tier = "filtered"
+area = "data-engineering"
+vendor = true
+
+# ---------------------------------------------------------------- Cloud data and AI
+[[feed]]
+name = "AWS Big Data"
+url = "https://aws.amazon.com/blogs/big-data/feed/"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "AWS Machine Learning"
+url = "https://aws.amazon.com/blogs/machine-learning/feed/"
+tier = "core"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "AWS News"
+url = "https://aws.amazon.com/blogs/aws/feed/"
+tier = "filtered"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "Google Cloud: Data Analytics"
+url = "https://cloudblog.withgoogle.com/products/data-analytics/rss/"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "Google Cloud: AI & ML"
+url = "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/"
+tier = "core"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "Microsoft Fabric"
+url = "https://blog.fabric.microsoft.com/en-us/blog/feed/"
+tier = "core"
+area = "data-engineering"
+vendor = true
+
+[[feed]]
+name = "Azure Weekly"
+url = "https://azureweekly.info/atom.xml"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "endjin"
+url = "https://endjin.com/atom.xml"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Google Developers Blog"
+url = "https://developers.googleblog.com/feeds/posts/default"
+tier = "filtered"
+area = "ai-engineering"
+vendor = true
+
+[[feed]]
+name = "The New Stack"
+url = "https://thenewstack.io/feed/"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "Cloudflare"
+url = "https://blog.cloudflare.com/rss/"
+tier = "filtered"
+area = "ai-engineering"
+vendor = true
+
+# ---------------------------------------------------------------- Big-tech engineering (keyword-filtered)
+[[feed]]
+name = "Netflix TechBlog"
+url = "https://netflixtechblog.com/feed"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Meta Engineering"
+url = "https://engineering.fb.com/feed/"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "Shopify Engineering"
+url = "https://shopify.engineering/blog.atom"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "Pinterest Engineering"
+url = "https://medium.com/feed/@Pinterest_Engineering"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Airbnb Engineering"
+url = "https://medium.com/feed/airbnb-engineering"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Lyft Engineering"
+url = "https://eng.lyft.com/feed"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Yelp Engineering"
+url = "https://engineeringblog.yelp.com/feed.xml"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Etsy Code as Craft"
+url = "https://codeascraft.com/feed/"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "eBay Tech Blog"
+url = "https://tech.ebayinc.com/rss/"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Expedia Group Technology"
+url = "https://medium.com/feed/expedia-group-tech"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Skyscanner Engineering"
+url = "https://medium.com/feed/@SkyscannerEng"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Zendesk Engineering"
+url = "https://medium.com/feed/zendesk-engineering"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "Zalando Engineering"
+url = "https://engineering.zalando.com/atom.xml"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Dropbox Tech"
+url = "https://dropbox.tech/feed"
+tier = "filtered"
+area = "ai-engineering"
+
+[[feed]]
+name = "Palantir Blog"
+url = "https://blog.palantir.com/feed"
+tier = "filtered"
+area = "data-architecture"
+
+[[feed]]
+name = "Capgemini Engineering"
+url = "https://capgemini.github.io/feed.xml"
+tier = "filtered"
+area = "ai-sdlc"
+
+[[feed]]
+name = "PayPal Technology"
+url = "https://medium.com/feed/paypal-tech"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "Thumbtack Engineering"
+url = "https://medium.com/feed/thumbtack-engineering"
+tier = "filtered"
+area = "data-engineering"
+
+[[feed]]
+name = "OLX Engineering"
+url = "https://tech.olx.com/feed"
+tier = "filtered"
+area = "data-engineering"
+
+# ---------------------------------------------------------------- Web watchlist (no working feed)
+# The skill runs each query with WebSearch, limited to the issue window.
+[[search]]
+query = "Anthropic engineering blog OR Anthropic news"
+site = "anthropic.com"
+
+[[search]]
+query = "Kiro spec-driven development blog"
+site = "kiro.dev"
+
+[[search]]
+query = "Cursor blog"
+site = "cursor.com"
+
+[[search]]
+query = "LlamaIndex blog document agents parsing"
+site = "llamaindex.ai"
+
+[[search]]
+query = "Unstructured blog document processing"
+site = "unstructured.io"
+
+[[search]]
+query = "Snowflake engineering blog"
+site = "snowflake.com"
+
+[[search]]
+query = "Uber engineering blog data AI"
+site = "uber.com"
+
+[[search]]
+query = "LinkedIn engineering blog data AI"
+site = "linkedin.com"
+
+[[search]]
+query = "new approach retrieval augmented generation agents evaluation"
+
+[[search]]
+query = "spec-driven development AI coding agents"
+
+[[search]]
+query = "intelligent document processing LLM OCR new"
+
+[[search]]
+query = "AIOps LLM incident root cause analysis new"
+
+[[search]]
+query = "lakehouse Iceberg data architecture new approach"
+
+[[search]]
+query = "open-weight model release edge on-device"
+
+# ---------------------------------------------------------------- GitHub
+[github]
+# Repos created within this many days are eligible for the search pass.
+created_within_days = 30
+min_stars = 150
+per_topic = 15
+trending_languages = ["", "python", "typescript", "rust", "go", "jupyter-notebook"]
+topics = [
+  "llm", "ai-agents", "agents", "mcp", "rag", "vector-database", "llmops", "evals",
+  "data-engineering", "etl", "lakehouse", "apache-iceberg", "duckdb", "dbt", "streaming",
+  "knowledge-graph", "ocr", "document-ai", "speech-recognition", "aiops", "spec-driven-development",
+  "coding-agent", "small-language-models", "edge-ai",
+]
+# Repos whose name or description match any of these are dropped.
+exclude = [
+  "awesome", "tutorial", "course", "roadmap", "interview", "cheatsheet", "cheat-sheet",
+  "prompts collection", "system prompts", "leaked", "crypto", "airdrop", "trading bot",
+  "free api", "jailbreak", "100 days", "learning path",
+]
